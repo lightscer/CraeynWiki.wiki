@@ -1,1 +1,1 @@
-Welcome to the CraeynWiki wiki!
+Welcome to the CraeynWiki!
